@@ -1,6 +1,6 @@
 import { motion } from "framer-motion";
 import Charts from "../components/Charts";
-import Navbar from "../components/NavBar";
+import Navbar from "../components/Navbar";
 import Insights from "../components/Insights";
 import { useApp } from "../context/AppContext";
 import SummaryCard from "../components/SummaryCard";
