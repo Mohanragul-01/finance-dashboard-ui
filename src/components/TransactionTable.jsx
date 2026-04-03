@@ -33,7 +33,7 @@ export default function TransactionTable() {
 
   return (
     <div className="bg-white/5 backdrop-blur-lg border border-white/10 shadow-xl p-6 rounded-2xl mt-6">
-      <div className="flex justify-between items-baseline mb-4">
+      <div className="flex justify-between items-baseline mb-4 flex-wrap gap-4">
         <h2 className="mb-6 text-2xl font-bold">Transactions</h2>
 
         {/* Search Bar */}
